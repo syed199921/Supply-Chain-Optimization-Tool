@@ -1,0 +1,15 @@
+# Python cache and compiled artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.env
+.env
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Data archives and temporary files
+data/raw/archive.zip
