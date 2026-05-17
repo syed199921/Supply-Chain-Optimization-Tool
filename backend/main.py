@@ -1,12 +1,12 @@
 from fastapi import FastAPI
-from backend.data_processing import load_dataset, summarize_dataset
-from backend.ai_model import generate_forecast
+from data_processing import load_dataset, summarize_dataset
+from ai_model import generate_forecast
 
 app = FastAPI(title="Supply Chain Optimization API")
 
 @app.get("/health")
 def health_check():
-    return {"status": "ok"}
+    return {"status":"ok"}
 
 @app.get("/dataset-summary")
 def dataset_summary():
